@@ -298,10 +298,10 @@ def test_guest_navigation_menu(driver):
             attachment_type=allure.attachment_type.TEXT,
         )
         texts = [t for t, _ in menu]
-        assert texts == ["Каталог", "Корзина", "Войти", "Регистрация"], f"Меню: {texts}"
+        assert texts == ["QQQКаталог", "Корзина", "Войти", "Регистрация"], f"Меню: {texts}"
         for text, href in menu:
             expected = {
-                "Каталог": "catalog.php",
+                "ZZZКаталог": "catalog.php",
                 "Корзина": "cart.php",
                 "Войти": "login.php",
                 "Регистрация": "register.php",

@@ -33,6 +33,6 @@ def test_open_slshop_page(driver):
             name="Заголовок вкладки",
             attachment_type=allure.attachment_type.TEXT,
         )
-        assert "главнаяQQQ" in title.lower(), (
+        assert "главная" in title.lower(), (
             f"Ожидался заголовок с 'главная', получено: '{title}'"
         )
